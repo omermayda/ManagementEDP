@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 246 48" aria-label="MAYDA"><g transform="scale(.75)"><circle cx="32" cy="32" r="31" fill="#ddfa67"/><g transform="rotate(35 32 32)" fill="#151715"><path d="M32 3a29 29 0 0 1 0 58 14.5 14.5 0 0 1 0-29 14.5 14.5 0 0 0 0-29"/><circle cx="32" cy="18" r="5"/><circle cx="32" cy="46" r="5" fill="#ddfa67"/></g>
+</g><g transform="translate(63 8)" fill="#fbfcf9">
+ <path d="M0 31V1h6l11 18L28 1h6v30h-5.6V10.7L17.8 28h-1.6L5.6 10.7V31Z"/>
+ <path id="a" fill-rule="evenodd" d="M38 31 51.8 1h5.8l13.8 30h-6.3l-2.9-6.6H47.1L44.2 31Zm11.25-11.6h10.8L54.65 7.1Z"/>
+ <path d="M68 1h6.8l9.5 13.9L93.7 1h6.7L87.2 20.2V31h-5.9V20.2Z" transform="translate(4)"/>
+ <path fill-rule="evenodd" d="M109 1h13.4C133 1 139 7.2 139 16s-6 15-16.6 15H109Zm5.8 5.2v19.6h7.3c6.9 0 10.9-3.9 10.9-9.8s-4-9.8-10.9-9.8Z"/>
+ <use href="#a" x="105"/>
+</g></svg>
